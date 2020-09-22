@@ -3,7 +3,7 @@
 /(index) : 메인<br>
 <br>
 /create : 그림 생성<br>
-/drawings : 그림 검색 및 보기<br>
+/search : 그림 검색 및 보기<br>
 /draw : 그림 그리기<br>
 <br>
 /login : 로그인<br>
