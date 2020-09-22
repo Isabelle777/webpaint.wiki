@@ -25,14 +25,14 @@
 - 그림 자르기, 그림 저장<br>
 <h2>데이터베이스</h2>
 <h3>auth</h3>
-로그인 인증
-- id / int(11) / not null / primary key / auto increment : 아이디 번호<br>
-- username / varchar(20) / not null : 닉네임<br>
-- password / char(64) : 비밀번호(해시)<br>
+로그인 인증<br>
+- <b>id / int(11) / not null / primary key / auto increment</b> : 아이디 번호<br>
+- <b>username / varchar(20) / not null</b> : 닉네임<br>
+- <b>password / char(64)</b> : 비밀번호(해시)<br>
 <br>
 <h3>profile</h3>
-프로필
-- id / int(11) / not null / primary key / auto increment : 아이디 번호(auth와 같이 생성)<br>
-- username / varchar(20) / not null : 닉네임(auth와 일치)<br>
-- img / char(?) : 프로필 이미지(s3에 저장된 파일명)<br>
-- intro / varchar(100) : 자기소개글<br>
+프로필<br>
+- <b>id / int(11) / not null / primary key / auto increment</b> : 아이디 번호(auth와 같이 생성)<br>
+- <b>username / varchar(20) / not null</b> : 닉네임(auth와 일치)<br>
+- <b>img / char(?)</b> : 프로필 이미지(s3에 저장된 파일명)<br>
+- <b>intro / varchar(100)</b> : 자기소개글<br>
