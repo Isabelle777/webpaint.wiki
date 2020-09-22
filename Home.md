@@ -15,7 +15,7 @@ create :<br>
 - 사진 없을때는 해상도 지정<br>
 <br>
 draw :<br>
-- 다른 사람들과 실시간으로 같이 그림 그리기<br>
+- 사람들과 함께 실시간으로 그림 그리기<br>
 - 특정 사람만 보기/보지 않기<br>
 - 채팅<br>
 <br>
@@ -24,3 +24,14 @@ draw :<br>
 - 텍스트, 지우개, 붓, 펜, 연필 등 그리기 도구<br>
 - 레이어<br>
 - 그림 자르기, 그림 저장<br>
+<h3>데이터베이스</h3>
+auth: 로그인 인증<br>
+- id / int(11) / not null / primary key / auto increment : 아이디 번호<br>
+- username / varchar(20) / not null : 닉네임<br>
+- password / char(64) : 비밀번호(해시)<br>
+<br>
+profile : 프로필<br>
+- id / int(11) / not null / primary key / auto increment : 아이디 번호(auth와 같이 생성)<br>
+- username / varchar(20) / not null : 닉네임(auth와 일치)<br>
+- img / char(?) : 프로필 이미지(s3에 저장된 파일명)<br>
+- intro / varchar(100) : 자기소개글<br>
