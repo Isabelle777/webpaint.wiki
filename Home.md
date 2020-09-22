@@ -38,7 +38,7 @@
 <h3>chat</h3>
 채팅<br>
 - <b>id / int(11) / not null / primary key / auto increment</b> : 아이디 번호<br>
-- <b>channel / ?? / not null : 채팅 채널<br>
+- <b>channel / ?? / not null</b> : 채팅 채널<br>
 - <b>username / varchar(20) / not null</b> : 닉네임<br>
 - <b>content / varchar(100) / not null</b> : 채팅 내용<br>
 - <b>time / datetime / not null</b> : 시간<br>
