@@ -24,7 +24,7 @@ draw :<br>
 - 텍스트, 지우개, 붓, 펜, 연필 등 그리기 도구<br>
 - 레이어<br>
 - 그림 자르기, 그림 저장<br>
-<h3>데이터베이스</h3>
+<h2>데이터베이스</h2>
 auth: 로그인 인증<br>
 - id / int(11) / not null / primary key / auto increment : 아이디 번호<br>
 - username / varchar(20) / not null : 닉네임<br>
