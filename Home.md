@@ -9,7 +9,7 @@
 /login : 로그인<br>
 /signup : 회원가입<br>
 /profile : 프로필<br>
-<h2>기능<h2>
+<h2>기능</h2>
 create :<br>
 - 사진 업로드<br>
 - 사진 없을때는 해상도 지정<br>
